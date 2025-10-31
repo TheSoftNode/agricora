@@ -1,0 +1,19 @@
+{
+  "name": "agricora-contracts",
+  "version": "1.0.0",
+  "description": "AGRICORA Smart Contracts - Autonomous Cross-Protocol Yield Harvester",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts",
+    "verify": "hardhat run scripts/verify.ts",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.1",
+    "hardhat": "^2.19.4",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.6"
+  }
+}

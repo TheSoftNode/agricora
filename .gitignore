@@ -1,0 +1,16 @@
+resources/
+
+node_modules
+.env
+.env.local
+*.log
+
+contracts/node_modules
+contracts/artifacts
+contracts/cache
+contracts/typechain
+contracts/typechain-types
+contracts/dist
+contracts/.env
+
+.DS_Store
